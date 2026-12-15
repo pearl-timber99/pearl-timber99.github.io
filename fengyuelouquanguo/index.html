@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>风月楼全国兼职_风月楼兼职信息发布_全国同城兼职平台</title>
+<meta name="description" content="风月楼全国兼职是面向全国城市的信息发布与同城招募平台，提供风月楼兼职信息、全国兼职岗位、同城兼职与线上兼职分类筛选，帮助用户了解岗位详情、城市分布与常见问题。">
+<meta name="keywords" content="风月楼全国兼职,风月楼兼职信息发布,全国同城兼职,同城兼职平台">
+<meta name="robots" content="index,follow">
+<meta name="author" content="风月楼全国兼职">
+<link rel="canonical" href="https://www.fengyuelou-jianzhi.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="风月楼全国兼职_风月楼兼职信息发布_全国同城兼职平台">
+<meta property="og:description" content="风月楼全国兼职平台，聚合全国同城兼职岗位与风月楼兼职信息发布，支持城市筛选、分类筛选与常见问题解答。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#7a2e6b;
+  --brand-2:#a94b93;
+  --brand-soft:#f3e7f1;
+  --accent:#0f6f6a;
+  --accent-soft:#e2f2f0;
+  --ink:#1d1a22;
+  --ink-2:#4a4453;
+  --line:#e2dce6;
+  --bg:#fbfafc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(46,20,42,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+ul,ol{margin:0;padding:0;list-style:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,6vw,4.5rem) 0}
+.section-head{margin-bottom:1.4rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 .5rem;letter-spacing:.5px}
+.section-head p{margin:0;color:var(--ink-2);max-width:56ch}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);background:var(--accent-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(251,250,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.9rem}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:1px}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1rem;cursor:pointer;color:var(--ink)}
+.nav ul{display:flex;flex-wrap:wrap;gap:.2rem}
+.nav a{display:block;padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);transition:background .2s,color .2s}
+.nav a:hover{background:var(--brand-soft);color:var(--brand)}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(150deg,#f7eef6 0%,#fbfafc 55%,#e9f5f3 100%);overflow:hidden}
+.hero::after{content:"";position:absolute;width:420px;height:420px;right:-140px;top:-160px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(169,75,147,.22),transparent 70%)}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:clamp(2rem,6vw,4rem) 0}
+.hero h1{font-size:clamp(1.6rem,4.2vw,2.7rem);line-height:1.35;margin:0 0 .9rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.3rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.btn{display:inline-block;padding:.72rem 1.3rem;border-radius:999px;font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(122,46,107,.28)}
+.btn-primary:hover{color:#fff}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.stats{display:flex;flex-wrap:wrap;gap:1.4rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.4rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.2rem;border:1px solid var(--line)}
+.hero-card h2{font-size:1.02rem;margin:0 0 .8rem}
+.hero-card ul li{display:flex;justify-content:space-between;gap:.6rem;font-size:.9rem;padding:.5rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.hero-card ul li:last-child{border-bottom:0}
+.hero-card ul li b{color:var(--ink);font-weight:600}
+.badge{font-size:.72rem;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:.1rem .55rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;box-shadow:var(--shadow)}
+.filter-bar input[type="search"],.filter-bar select{font-family:inherit;font-size:.92rem;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);min-width:0}
+.filter-bar input[type="search"]{flex:1 1 240px}
+.filter-bar select{flex:0 1 170px}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0 1.4rem}
+.tag{cursor:pointer;font-size:.85rem;padding:.35rem .85rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink-2);transition:all .18s;font-family:inherit}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#dccfe2}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.5}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.76rem;color:var(--ink-2)}
+.card-meta span{background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:.1rem .55rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.5rem;border-top:1px dashed var(--line)}
+.icon-btn{display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;font-family:inherit;background:transparent;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;cursor:pointer;color:var(--ink-2);transition:all .18s}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fde8f1;border-color:#e7b9d4;color:#b2256c}
+.icon-btn.saved{background:var(--accent-soft);border-color:#a9d9d4;color:var(--accent)}
+.empty{grid-column:1/-1;text-align:center;padding:2rem;color:var(--ink-2);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* highlights */
+.hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.hl-card{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem;transition:border-color .2s,transform .2s}
+.hl-card:hover{border-color:var(--brand-2);transform:translateY(-3px)}
+.hl-card h3{margin:.2rem 0 .5rem;font-size:1.05rem}
+.hl-card p{font-size:.9rem;color:var(--ink-2);margin:0}
+.hl-ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand);font-weight:700}
+
+/* article */
+.article-panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2.2rem);box-shadow:var(--shadow)}
+.article-panel h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .4rem}
+.article-panel h3{font-size:1.08rem;margin:1.6rem 0 .5rem;color:var(--brand)}
+.article-panel p{margin:0 0 .9rem;color:var(--ink-2)}
+.article-meta{font-size:.84rem;color:var(--ink-2);margin-bottom:1rem;display:flex;flex-wrap:wrap;gap:.8rem}
+.quote{border-left:4px solid var(--brand-2);background:var(--brand-soft);padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:var(--ink);font-size:.94rem;margin:1.1rem 0}
+.tip-list li{padding-left:1.3rem;position:relative;margin-bottom:.5rem;color:var(--ink-2);font-size:.93rem}
+.tip-list li::before{content:"";position:absolute;left:0;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--brand-2)}
+
+/* cities */
+.city-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:.9rem}
+.city-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;transition:all .2s}
+.city-item:hover{border-color:var(--brand);background:#fff}
+.city-item b{display:block;font-size:.98rem;color:var(--ink)}
+.city-item span{font-size:.82rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;font-family:inherit;font-size:.98rem;font-weight:600;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.85rem;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta-band{background:linear-gradient(135deg,#4b1f43,#7a2e6b 60%,#0f6f6a);color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.6vw,1.8rem)}
+.cta-band p{margin:0;color:#f0e3ee;font-size:.94rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+
+/* footer */
+.site-footer{background:#241a26;color:#d9cfdf;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.86rem;color:#bcafc4}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#d9cfdf}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#a495ae;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + back top */
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#241a26;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.4rem}
+  .hl-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.5rem .8rem}
+  .nav a{padding:.7rem .6rem;border-bottom:1px dashed var(--line)}
+  .hl-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"风月楼全国兼职",
+  "alternateName":"风月楼兼职信息发布",
+  "url":"https://www.fengyuelou-jianzhi.example/",
+  "description":"风月楼全国兼职是面向全国城市的信息发布与同城招募平台，提供风月楼兼职信息、全国兼职岗位与同城兼职分类筛选。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"风月楼全国兼职",
+    "url":"https://www.fengyuelou-jianzhi.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.fengyuelou-jianzhi.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="风月楼全国兼职 首页">
+      <span class="logo-mark" aria-hidden="true">风</span>
+      <span>风月楼全国兼职<small>全国同城兼职信息发布</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#positions">兼职岗位</a></li>
+        <li><a href="#highlights">平台亮点</a></li>
+        <li><a href="#guide">发布指南</a></li>
+        <li><a href="#cities">城市分布</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">全国同城 · 信息透明</span>
+        <h1 id="heroTitle">风月楼全国<em>兼职</em>信息发布平台，连接每一座城市的同城机会</h1>
+        <p class="lead">风月楼全国兼职面向全国主要城市提供兼职信息发布与岗位分类展示，覆盖线下同城兼职、线上兼职、活动执行与长期灵活用工等方向。平台以信息真实、分类清晰、响应及时为核心，帮助求职者快速找到合适的同城岗位，也帮助发布方高效触达本地人群。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#positions">浏览兼职岗位</a>
+          <a class="btn btn-ghost" href="#guide">查看发布指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>320+</b><span>覆盖城市与城区</span></div>
+          <div class="stat"><b>48,600</b><span>日均在招兼职信息</span></div>
+          <div class="stat"><b>18,900</b><span>本地认证发布方</span></div>
+          <div class="stat"><b>2.5h</b><span>平均信息审核时长</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日热门兼职方向">
+        <h2>今日热门兼职方向</h2>
+        <ul>
+          <li><span>同城活动执行与现场协助</span><b>广州 · 成都</b></li>
+          <li><span>门店临时理货与陈列支持</span><b>杭州 · 武汉</b></li>
+          <li><span>短视频拍摄与剪辑短期合作</span><b>线上 · 全国</b></li>
+          <li><span>展会引导与资料发放</span><b>上海 · 深圳</b></li>
+          <li><span>社区推广与口碑调研</span><b>西安 · 南京</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="positions" aria-labelledby="positionsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">兼职岗位</span>
+        <h2 id="positionsTitle">风月楼兼职信息发布：按城市与类型筛选同城岗位</h2>
+        <p>输入城市、岗位类型或关键词，即可实时筛选风月楼全国兼职信息。点击标签可快速切换分类，收藏与点赞状态会即时保存。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="兼职信息筛选">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索兼职关键词</label>
+        <input type="search" id="searchInput" placeholder="搜索城市、岗位或关键词，例如：广州 展会 兼职" autocomplete="off">
+        <label for="citySelect" style="position:absolute;left:-9999px">选择城市</label>
+        <select id="citySelect">
+          <option value="all">全部城市</option>
+          <option value="广州">广州</option>
+          <option value="上海">上海</option>
+          <option value="北京">北京</option>
+          <option value="深圳">深圳</option>
+          <option value="成都">成都</option>
+          <option value="杭州">杭州</option>
+          <option value="武汉">武汉</option>
+          <option value="西安">西安</option>
+          <option value="全国">线上全国</option>
+        </select>
+        <label for="typeSelect" style="position:absolute;left:-9999px">选择类型</label>
+        <select id="typeSelect">
+          <option value="all">全部类型</option>
+          <option value="线下同城">线下同城</option>
+          <option value="线上兼职">线上兼职</option>
+          <option value="活动执行">活动执行</option>
+          <option value="长期灵活">长期灵活</option>
+        </select>
+        <button class="btn btn-ghost" type="button" id="resetBtn">重置</button>
+      </div>
+
+      <div class="tags" id="tagBar" role="group" aria-label="快捷标签筛选">
+        <button class="tag active" type="button" data-tag="all">全部</button>
+        <button class="tag" type="button" data-tag="线下同城">线下同城</button>
+        <button class="tag" type="button" data-tag="线上兼职">线上兼职</button>
+        <button class="tag" type="button" data-tag="活动执行">活动执行</button>
+        <button class="tag" type="button" data-tag="长期灵活">长期灵活</button>
+      </div>
+
+      <p class="result-note" id="resultNote">共展示 8 条风月楼全国兼职信息</p>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-city="广州" data-type="活动执行" data-keywords="广州 展会 引导 活动执行 兼职">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/fyl-gz/640/400" alt="广州会展中心现场引导与资料发放兼职工作场景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>广州会展中心现场引导与资料发放</h3>
+            <p>周末两日展会兼职，负责观众引导、资料发放与现场秩序协助，提供统一服装与工作餐。</p>
+            <div class="card-meta"><span>广州</span><span>活动执行</span><span>日结</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞 广州会展中心现场引导兼职">♥ <b class="like-count">128</b></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏 广州会展中心现场引导兼职">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-city="上海" data-type="线下同城" data-keywords="上海 门店 理货 陈列 线下同城 兼职">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/fyl-sh/640/400" alt="上海商圈门店临时理货与货架陈列兼职工作场景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>上海商圈门店临时理货与陈列支持</h3>
+            <p>节假日门店客流高峰支援，负责补货上架、价签核对与货架整理，适合有零售经验者。</p>
+            <div class="card-meta"><span>上海</span><span>线下同城</span><span>周结</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞 上海商圈门店临时理货兼职">♥ <b class="like-count">94</b></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏 上海商圈门店临时理货兼职">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-city="全国" data-type="线上兼职" data-keywords="全国 线上 短视频 剪辑 兼职">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/fyl-online/640/400" alt="线上短视频剪辑与脚本整理兼职远程工作场景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>全国线上短视频剪辑与脚本整理</h3>
+            <p>远程承接短视频粗剪、字幕校对与素材归档，按条结算，时间自由，需自备常用剪辑工具。</p>
+            <div class="card-meta"><span>线上全国</span><span>线上兼职</span><span>按条结算</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞 全国线上短视频剪辑兼职">♥ <b class="like-count">216</b></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏 全国线上短视频剪辑兼职">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-city="成都" data-type="长期灵活" data-keywords="成都 社区 推广 调研 长期灵活 兼职">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/fyl-cd/640/400" alt="成都社区推广与口碑调研兼职人员与居民交流场景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>成都社区推广与口碑调研长期灵活岗</h3>
+            <p>按周排班走访社区，完成问卷调研与品牌推广记录，可长期合作，适合擅长沟通的本地居民。</p>
+            <div class="card-meta"><span>成都</span><span>长期灵活</span><span>月结</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞 成都社区推广与口碑调研兼职">♥ <b class="like-count">73</b></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏 成都社区推广与口碑调研兼职">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-city="深圳" data-type="活动执行" data-keywords="深圳 展会 现场 协助 活动执行 兼职">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/fyl-sz/640/400" alt="深圳科技展现场协助与签到引导兼职工作场景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>深圳科技展现场协助与签到引导</h3>
+            <p>负责展台签到核验、物料整理与嘉宾动线引导，单场两至三天，提供岗前说明与工作餐。</p>
+            <div class="card-meta"><span>深圳</span><span>活动执行</span><span>场次结算</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞 深圳科技展现场协助兼职">♥ <b class="like-count">157</b></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏 深圳科技展现场协助兼职">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-city="杭州" data-type="线上兼职" data-keywords="杭州 客服 在线 排版 线上兼职">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/fyl-hz/640/400" alt="杭州居家在线客服与内容排版线上兼职工作场景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>杭州在线客服与内容排版远程兼职</h3>
+            <p>晚间时段处理在线咨询与内容排版校对，单班三小时起，需稳定在线，接受岗前培训。</p>
+            <div class="card-meta"><span>杭州</span><span>线上兼职</span><span>月结</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞 杭州在线客服与内容排版兼职">♥ <b class="like-count">109</b></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏 杭州在线客服与内容排版兼职">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-city="武汉" data-type="线下同城" data-keywords="武汉 快递 分拣 同城 兼职">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/fyl-wh/640/400" alt="武汉同城快递站点夜间分拣与扫描兼职工作场景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>武汉同城站点夜间分拣与扫描</h3>
+            <p>夜间时段参与包裹分拣、扫码与装筐，站立作业为主，站点提供手套与夜宵补贴。</p>
+            <div class="card-meta"><span>武汉</span><span>线下同城</span><span>日结</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞 武汉同城站点夜间分拣兼职">♥ <b class="like-count">85</b></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏 武汉同城站点夜间分拣兼职">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-city="北京" data-type="长期灵活" data-keywords="北京 数据 标注 整理 长期灵活 兼职">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/fyl-bj/640/400" alt="北京办公区数据标注与资料整理长期灵活兼职场景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>北京数据标注与资料整理长期灵活岗</h3>
+            <p>按项目批次完成文本标注与表格整理，可选到岗或远程，周期稳定，适合细心耐心的求职者。</p>
+            <div class="card-meta"><span>北京</span><span>长期灵活</span><span>项目结算</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞 北京数据标注与资料整理兼职">♥ <b class="like-count">132</b></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏 北京数据标注与资料整理兼职">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="highlights" aria-labelledby="hlTitle" style="background:linear-gradient(180deg,#fbfafc,#f5eff6)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台亮点</span>
+        <h2 id="hlTitle">为什么越来越多用户选择风月楼全国兼职</h2>
+        <p>平台围绕信息审核、分类导航与沟通效率三件事持续优化，让每一条风月楼兼职信息发布都经得起推敲。</p>
+      </div>
+      <div class="hl-grid">
+        <div class="hl-card">
+          <div class="hl-ico" aria-hidden="true">审</div>
+          <h3>双人信息审核</h3>
+          <p>发布方资质与岗位描述经过机器初筛加人工复核，薪资口径、工作地点与工时必须在正文中明确，避免模糊表述造成的理解偏差。</p>
+        </div>
+        <div class="hl-card">
+          <div class="hl-ico" aria-hidden="true">类</div>
+          <h3>城市与类型双维度分类</h3>
+          <p>全国同城兼职按城市、类型、结算周期三维打标，求职者可从同城兼职平台筛选中快速收敛范围，减少无效沟通时间。</p>
+        </div>
+        <div class="hl-card">
+          <div class="hl-ico" aria-hidden="true">快</div>
+          <h3>审核与响应时效</h3>
+          <p>工作日信息平均审核时长约 2.5 小时，紧急岗位可走加急通道。发布方接到咨询后需在约定窗口内回复，长期未响应的信息会自动降权。</p>
+        </div>
+        <div class="hl-card">
+          <div class="hl-ico" aria-hidden="true">护</div>
+          <h3>隐私与安全提示</h3>
+          <p>平台不鼓励提前缴纳任何费用，所有涉及押金、培训费的说明都会标注风险提示。风月楼兼职信息发布的联系方式默认部分隐藏，需主动确认后再展示。</p>
+        </div>
+        <div class="hl-card">
+          <div class="hl-ico" aria-hidden="true">点</div>
+          <h3>真实评价与回访</h3>
+          <p>兼职结束后的回访结果会沉淀为发布方信用记录，累计好评可在卡片上直观呈现，帮助后来者判断岗位可信度与沟通体验。</p>
+        </div>
+        <div class="hl-card">
+          <div class="hl-ico" aria-hidden="true">城</div>
+          <h3>覆盖 320+ 城市与城区</h3>
+          <p>从一线城市核心商圈到二三线城市城区，全国同城兼职信息持续更新。系统会根据定位与历史浏览推荐同城岗位，也支持手动切换城市查看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <article class="article-panel">
+        <span class="eyebrow">发布指南</span>
+        <h2 id="guideTitle">从零开始：如何完成一条规范的风月楼兼职信息发布</h2>
+        <div class="article-meta">
+          <span>编辑：风月楼全国兼职编辑部</span>
+          <span>更新时间：2026 年 12 月 3 日</span>
+          <span>阅读约 4 分钟</span>
+        </div>
+        <p>一条合格的兼职信息，首先要解决的是“对方能不能在三十秒内看懂”。很多发布方习惯把岗位写成一段长文，把地点、时间、结算方式混在一起，结果求职者反复追问，双方都消耗精力。在风月楼全国兼职平台，我们建议把岗位拆成五个必填要素：城市与具体商圈、工作时段、岗位内容、结算方式、联系方式。这五项清晰之后，信息的通过率与咨询质量都会明显提升。</p>
+
+        <h3>一、城市与地点要写到可导航的颗粒度</h3>
+        <p>只写“市中心”“附近”会让同城兼职用户无从判断通勤成本。建议写成“杭州西湖区某商圈门店”“广州天河区会展中心北门集合”，既保护了隐私，又能让对方大致测算距离。如果岗位本身是线上兼职，则直接标注“线上全国”，并在描述中说明是否需要到岗面试、是否需要固定在线时段。</p>
+
+        <h3>二、岗位内容用动词描述，避免空话</h3>
+        <p>“协助日常工作”几乎不传递有效信息，而“负责展台签到核验、引导观众动线、整理宣传物料”就具体得多。全国同城兼职的岗位差异大，活动执行、门店支持、线上剪辑、数据整理各有不同的能力要求。把动作写清楚，能显著减少不适合的应聘者，也能让合适的人更快下决心。</p>
+
+        <h3>三、结算周期与费用说明必须前置</h3>
+        <p>日结、周结、月结、按条结算、场次结算，这些词对求职者的决策影响极大。同时请明确餐补、交通补贴、服装要求是否提供。平台的风月楼兼职信息发布规范明确要求不得以任何名义收取押金，若出现可疑收费描述，审核会被直接驳回并记录。</p>
+
+        <div class="quote">真正高质量的信息不是标题写得热闹，而是对方看完不需要再问三个问题。把时间、地点、内容、结算、联系五件事讲明白，沟通效率至少提升一半。</div>
+
+        <h3>四、图片与描述要保持一致</h3>
+        <p>岗位配图建议使用真实场景或清晰的示意场景，例如展会引导、门店理货、远程剪辑工位等。图文一致既能提升点击后的信任度，也符合平台的图片 alt 描述规范。我们不建议使用与岗位无关的夸张素材，那会让求职者产生落差，最终影响发布方的信用分。</p>
+
+        <h3>五、发布后的维护同样重要</h3>
+        <ul class="tip-list">
+          <li>岗位满员后请及时下架，避免大量无效咨询积压。</li>
+          <li>回复咨询尽量给出明确的时间与地址，减少来回确认。</li>
+          <li>兼职结束后邀请对方给出简短评价，沉淀发布方信用记录。</li>
+          <li>长期灵活岗位可设置固定排班节奏，让同城兼职者更愿意长期合作。</li>
+          <li>若临时调整结算方式或工作内容，应主动更新信息而不是口头变更。</li>
+        </ul>
+
+        <h3>六、发布方与求职者的双向负责</h3>
+        <p>平台始终认为，全国同城兼职的体验取决于双向负责。发布方按时结算、如实描述，求职者守时到岗、按约完成任务，双方共同努力才能让风月楼全国兼职的信息池保持干净。对多次爽约、虚假描述、临时违约的情况，系统会通过信用分机制进行约束，情节严重的账号将被限制发布权限。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="cities" aria-labelledby="citiesTitle" style="background:linear-gradient(180deg,#f5eff6,#fbfafc)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">城市分布</span>
+        <h2 id="citiesTitle">全国同城兼职信息发布活跃城市一览</h2>
+        <p>以下城市为近期风月楼全国兼职信息更新较为密集的地区，可按需切换查看当地同城岗位与分类。</p>
+      </div>
+      <div class="city-grid">
+        <div class="city-item"><b>广州</b><span>会展执行 · 门店支援 · 短时配送</span></div>
+        <div class="city-item"><b>上海</b><span>商圈理货 · 活动协助 · 资料整理</span></div>
+        <div class="city-item"><b>北京</b><span>数据标注 · 展会引导 · 长期灵活岗</span></div>
+        <div class="city-item"><b>深圳</b><span>科技展会 · 现场协作 · 线上剪辑</span></div>
+        <div class="city-item"><b>成都</b><span>社区调研 · 推广执行 · 门店兼职</span></div>
+        <div class="city-item"><b>杭州</b><span>在线客服 · 内容排版 · 电商客服支援</span></div>
+        <div class="city-item"><b>武汉</b><span>站点分拣 · 仓储协助 · 夜间岗位</span></div>
+        <div class="city-item"><b>西安</b><span>展会引导 · 校园活动 · 文旅讲解协助</span></div>
+        <div class="city-item"><b>南京</b><span>门店促销 · 活动执行 · 远程客服</span></div>
+        <div class="city-item"><b>重庆</b><span>商圈推广 · 餐饮临时工 · 调研走访</span></div>
+        <div class="city-item"><b>天津</b><span>仓储理货 · 展台支持 · 线上兼职</span></div>
+        <div class="city-item"><b>全国线上</b><span>剪辑 · 标注 · 客服 · 排版校对</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于风月楼全国兼职的十个高频疑问</h2>
+        <p>点击问题展开查看答案，覆盖发布流程、审核时效、结算方式与安全提示。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>风月楼全国兼职平台需要注册才能浏览吗？</span><span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">浏览与筛选岗位无需注册，可直接查看城市、类型与岗位描述。收藏与点赞状态保存在本地浏览器中，注册账号后才会同步到云端，并可用于发布信息与接收沟通提醒。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>风月楼兼职信息发布多久能审核完成？</span><span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">工作日平均审核时长约 2.5 小时，常规时段在 24 小时内完成。若信息缺少结算方式、地点描述或存在可疑收费表述，审核会退回并要求修改后重新提交。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>全国同城兼职是否必须公开招聘薪资？</span><span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">我们强烈建议公开结算方式与薪资口径，例如“日结 150 元含餐”或“按条结算，每条 20 至 40 元”。若确实需要面议，也请在正文中说明计价单位，避免使用“待遇优厚”等无法验证的表述。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>线上兼职和线下同城兼职在审核上有区别吗？</span><span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">有。线上兼职会额外核查是否需要缴纳设备费、培训费，以及对固定在线时段的要求是否合理；线下同城兼职则重点关注工作地点颗粒度、工作时段与结算周期是否清晰一致。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>遇到要求提前交费的情况怎么办？</span><span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">任何以押金、培训费、服装费名义提前收费的信息均不符合平台规范。请勿转账，并保留沟通记录，通过页面反馈入口举报，平台会在核实后下架信息并限制账号发布权限。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>同一发布方可发布多少个同城岗位？</span><span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">认证发布方在同一城市同时展示的岗位建议不超过 10 个，以保障信息质量与响应效率。跨城市发布需分别提交各城市岗位，系统会按城市维度独立审核与排序。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>长期灵活岗和短期兼职有什么区别？</span><span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">长期灵活岗通常持续四周以上，按周或按月排班，适合希望稳定合作的人群；短期兼职则以单日、单场或单批次为主。两类岗位在筛选器中分开标注，结算周期与到岗频次也不相同。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>如何提高岗位在地城市的展示排名？</span><span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">影响排名的因素包括信息完整度、结算方式明确程度、发布方信用记录、咨询响应速度以及用户评价。持续维护岗位状态、及时下架已满员信息，通常比重复发布更有效。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">加入风月楼全国兼职，让同城机会更快被看见</h2>
+          <p>无论你是希望找到合适同城兼职的求职者，还是有真实岗位需求的发布方，都可以在这里完成一次规范、透明的对接。平台提供分类筛选、信用记录与常见问题支持，帮助双方降低沟通成本。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <a class="btn btn-ghost" href="#positions">开始筛选岗位</a>
+          <a class="btn btn-ghost" href="#guide">阅读发布规范</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>风月楼全国兼职</h3>
+        <p>风月楼全国兼职是面向全国城市的兼职信息发布与同城招募平台，提供风月楼兼职信息发布、全国同城兼职分类筛选与岗位常见问题解答。平台倡导信息真实、结算透明、双向负责。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#positions">兼职岗位列表</a></li>
+          <li><a href="#highlights">平台亮点</a></li>
+          <li><a href="#guide">发布指南</a></li>
+          <li><a href="#cities">城市分布</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>岗位方向</h3>
+        <ul>
+          <li><a href="#positions">线下同城兼职</a></li>
+          <li><a href="#positions">线上兼职</a></li>
+          <li><a href="#positions">活动执行兼职</a></li>
+          <li><a href="#positions">长期灵活岗位</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与规范</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">信息发布规范</a></li>
+          <li><a href="#join">合作与反馈</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 风月楼全国兼职 · 全国同城兼职信息发布平台</span>
+      <span>信息仅供参考，请核实岗位详情后再做决定</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选逻辑 */
+  var cardGrid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(cardGrid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var citySelect = document.getElementById('citySelect');
+  var typeSelect = document.getElementById('typeSelect');
+  var tagBar = document.getElementById('tagBar');
+  var tags = Array.prototype.slice.call(tagBar.querySelectorAll('.tag'));
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = 'all';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var city = citySelect.value;
+    var type = typeSelect.value;
+    var visible = 0;
+
+    cards.forEach(function(card){
+      var cityVal = card.getAttribute('data-city');
+      var typeVal = card.getAttribute('data-type');
+      var kw = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+
+      var okCity = (city === 'all') || (cityVal === city);
+      var okType = (type === 'all') || (typeVal === type);
+      var okTag = (activeTag === 'all') || (typeVal === activeTag);
+      var okQuery = (!q) || kw.indexOf(q) !== -1;
+
+      var show = okCity && okType && okTag && okQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+
+    var empties = cardGrid.querySelectorAll('.empty');
+    Array.prototype.forEach.call(empties, function(el){ el.remove(); });
+    if(visible === 0){
+      var div = document.createElement('div');
+      div.className = 'empty';
+      div.textContent = '没有匹配的风月楼全国兼职信息，请尝试更换城市、类型或关键词。';
+      cardGrid.appendChild(div);
+    }
+    resultNote.textContent = '共展示 ' + visible + ' 条风月楼全国兼职信息';
+  }
+
+  searchInput.addEventListener('input', applyFilters);
+  citySelect.addEventListener('change', applyFilters);
+  typeSelect.addEventListener('change', applyFilters);
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      activeTag = tag.getAttribute('data-tag');
+      applyFilters();
+    });
+  });
+
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    searchInput.value = '';
+    citySelect.value = 'all';
+    typeSelect.value = 'all';
+    activeTag = 'all';
+    tags.forEach(function(t){ t.classList.remove('active'); });
+    tags[0].classList.add('active');
+    applyFilters();
+    showToast('筛选条件已重置');
+  });
+
+  /* 点赞与收藏 */
+  cardGrid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.like-count');
+      var num = parseInt(countEl.textContent, 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        countEl.textContent = num - 1;
+        showToast('已取消点赞');
+      }else{
+        likeBtn.classList.add('liked');
+        countEl.textContent = num + 1;
+        showToast('感谢点赞，让这条兼职信息更受关注');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已收藏该兼职信息');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var isOpen = item.classList.contains('open');
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(el){
+      el.classList.remove('open');
+      el.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
